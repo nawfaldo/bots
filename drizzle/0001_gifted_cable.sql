@@ -1,0 +1,1 @@
+ALTER TABLE `conversations` DROP COLUMN `claude_session_id`;

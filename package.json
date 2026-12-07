@@ -1,0 +1,41 @@
+{
+    "name":  "bot",
+    "private":  true,
+    "version":  "0.0.1",
+    "type":  "module",
+    "scripts":  {
+                    "dev":  "vite dev",
+                    "build":  "vite build",
+                    "preview":  "vite preview",
+                    "prepare":  "svelte-kit sync || echo \u0027\u0027",
+                    "check":  "svelte-kit sync \u0026\u0026 svelte-check --tsconfig ./tsconfig.json",
+                    "check:watch":  "svelte-kit sync \u0026\u0026 svelte-check --tsconfig ./tsconfig.json --watch",
+                    "db:generate":  "drizzle-kit generate",
+                    "db:studio":  "drizzle-kit studio",
+                    "gmail:login":  "bun scripts/gmail-login.ts",
+                    "briefing":  "bun scripts/briefing.ts",
+                    "lms:login":  "bun scripts/lms-login.ts",
+                    "lms:check":  "bun scripts/lms-check.ts"
+                },
+    "devDependencies":  {
+                            "@sveltejs/adapter-auto":  "^8.0.0",
+                            "@sveltejs/kit":  "^3.0.0",
+                            "@sveltejs/vite-plugin-svelte":  "^7.2.0",
+                            "@tailwindcss/vite":  "^4.3.0",
+                            "@types/node":  "^26.6.5",
+                            "drizzle-kit":  "^0.31.11",
+                            "svelte":  "^5.57.1",
+                            "svelte-check":  "^4.6.0",
+                            "tailwindcss":  "^4.3.0",
+                            "typescript":  "^6.0.3",
+                            "vite":  "^8.3.0"
+                        },
+    "imports":  {
+                    "#lib":  "./src/lib/index.js",
+                    "#lib/*":  "./src/lib/*"
+                },
+    "dependencies":  {
+                         "@libsql/client":  "^0.18.0",
+                         "drizzle-orm":  "^0.45.4"
+                     }
+}

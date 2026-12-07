@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <!-- Background tile subtle gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#202226" />
+      <stop offset="100%" stop-color="#141517" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background tile with subtle border -->
+  <rect width="128" height="128" rx="28" fill="url(#bgGrad)" stroke="#2d2f35" stroke-width="1.5" />
+</svg>
